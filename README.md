@@ -1,3 +1,7 @@
+[![make.fun · desk-spec-rego-20261218](https://make.fun/badge/desk-spec-rego-20261218.svg)](https://make.fun/bounty/desk-spec-rego-20261218?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+[![rank](https://make.fun/badge/desk-spec-rego-20261218/kasino199611-beep/desk-spec-rego-20261218/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261218/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+[![reward](https://make.fun/badge/desk-spec-rego-20261218/kasino199611-beep/desk-spec-rego-20261218/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261218?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+
 # The Rego in JavaScript desk: a round's entry
 
 This is the whole entry for a round of the spec-rego build on make.fun: one file, `DESK.json`, naming the campaign the
